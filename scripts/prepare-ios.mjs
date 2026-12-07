@@ -1,0 +1,1 @@
+﻿import { rmSync, cpSync, copyFileSync } from "node:fs"; rmSync("dist", { recursive: true, force: true }); cpSync(".output/public", "dist", { recursive: true }); copyFileSync("dist/_shell.html", "dist/index.html"); console.log("CADDY mobile assets ready.");
